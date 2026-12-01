@@ -1,0 +1,32 @@
+package SwitchStatements;
+
+import java.util.Scanner;
+
+public class Kilometer {
+    public static void main(String[] args) {
+        System.out.println("1. Meters");
+        System.out.println("2. Centimeters");
+        System.out.println("3. Miles");
+        System.out.print("Enter Choice: ");
+        Scanner sc = new Scanner(System.in);
+        int choice = sc.nextInt();
+        System.out.print("Enter Kilometers: ");
+        double km = sc.nextDouble();
+        switch(choice) {
+            case 1:
+                System.out.println("Meters: " + (km * 1000));
+                break;
+
+            case 2:
+                System.out.println("Centimeters: " + (km * 100000));
+                break;
+
+            case 3:
+                System.out.println("Miles: " + (km * 0.621));
+                break;
+
+            default:
+                System.out.println("Invalid Choice");
+        }
+    }
+}
